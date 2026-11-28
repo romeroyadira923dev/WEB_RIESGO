@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gestión · Gestión de riesgos Moa</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <header class="top">
+    <a class="brand" href="index.html">Gestión de riesgos · Moa</a>
+    <nav class="menu" aria-label="Principal">
+      <a href="index.html">Inicio</a>
+      <a href="amenazas.html">Amenazas</a>
+      <a href="vulnerabilidades.html">Vulnerabilidades</a>
+      <a href="gestion.html">Gestión</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="page-head">
+      <div class="crumbs"><a href="index.html">Inicio</a> / Gestión</div>
+      <div class="tag">Preparar y responder</div>
+      <h1>Ciclo de gestión</h1>
+      <p>La gestión funciona como un ciclo: lo que se aprende en una emergencia alimenta la prevención del siguiente evento. Haz clic en cada fase para ver sus medidas.</p>
+    </div>
+
+    <section>
+      <h2>Las cuatro fases</h2>
+      <div class="steps">
+        <button class="step" data-step="prevenir" aria-expanded="false">
+          <b>1 · Prevenir</b>
+          Ordenamiento territorial y control de construcciones en zonas de riesgo.
+        </button>
+        <button class="step" data-step="mitigar" aria-expanded="false">
+          <b>2 · Mitigar</b>
+          Reforzar viviendas y servicios críticos, proteger cauces y laderas.
+        </button>
+        <button class="step" data-step="preparar" aria-expanded="false">
+          <b>3 · Preparar</b>
+          Alerta temprana, planes familiares, simulacros y refugios.
+        </button>
+        <button class="step" data-step="recuperar" aria-expanded="false">
+          <b>4 · Recuperar</b>
+          Evaluación de daños, servicios y reconstrucción segura.
+        </button>
+        <div class="step-detail" id="paso-detalle" hidden></div>
+      </div>
+    </section>
+
+    <section class="band">
+      <h2>Quién participa</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>Gobierno municipal</h3>
+          <p>Coordina el Consejo de Defensa Municipal, aprueba el plan y asigna recursos.</p>
+        </div>
+        <div class="card">
+          <h3>Instituciones técnicas</h3>
+          <p>Aportan estudios de amenazas, evaluación de edificaciones y vigilancia de infraestructuras.</p>
+        </div>
+        <div class="card">
+          <h3>Comunidad</h3>
+          <p>Conoce el territorio, participa en simulacros y mantiene activos sus planes familiares.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <strong>Gestión de riesgos y vulnerabilidades · Municipio de Moa, Holguín, Cuba</strong>
+    <p>Información orientativa. © <span id="anio"></span></p>
+    <nav aria-label="Pie">
+      <a href="index.html">Inicio</a>
+      <a href="amenazas.html">Amenazas</a>
+      <a href="vulnerabilidades.html">Vulnerabilidades</a>
+      <a href="gestion.html">Gestión</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

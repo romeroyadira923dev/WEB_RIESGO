@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Amenazas · Gestión de riesgos Moa</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <header class="top">
+    <a class="brand" href="index.html">Gestión de riesgos · Moa</a>
+    <nav class="menu" aria-label="Principal">
+      <a href="index.html">Inicio</a>
+      <a href="amenazas.html">Amenazas</a>
+      <a href="vulnerabilidades.html">Vulnerabilidades</a>
+      <a href="gestion.html">Gestión</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="page-head">
+      <div class="crumbs"><a href="index.html">Inicio</a> / Amenazas</div>
+      <div class="tag">Identificar</div>
+      <h1>Principales amenazas</h1>
+      <p>Niveles orientativos para la planificación local. Deben validarse con el Consejo de Defensa Municipal y con los estudios técnicos vigentes.</p>
+    </div>
+
+    <section>
+      <h2>Inventario de amenazas</h2>
+      <table>
+        <thead>
+          <tr><th>Amenaza</th><th>Por qué importa en Moa</th><th>Nivel orientativo</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Ciclones tropicales y vientos fuertes</strong></td>
+            <td>Afectan viviendas, tendido eléctrico, comunicaciones y costa. La temporada ciclónica va de junio a noviembre.</td>
+            <td><span class="lvl alto">Alto</span></td>
+          </tr>
+          <tr>
+            <td><strong>Lluvias intensas e inundaciones</strong></td>
+            <td>Las precipitaciones son elevadas y las zonas bajas cercanas a cauces y litoral se anegan con facilidad.</td>
+            <td><span class="lvl alto">Alto</span></td>
+          </tr>
+          <tr>
+            <td><strong>Deslizamientos de laderas</strong></td>
+            <td>El relieve montañoso y los suelos saturados por lluvias aumentan el riesgo en barrios y vías en pendiente.</td>
+            <td><span class="lvl medio">Medio</span></td>
+          </tr>
+          <tr>
+            <td><strong>Riesgo industrial y de colas minero-metalúrgicas</strong></td>
+            <td>La actividad de procesamiento de níquel genera depósitos de residuos. Su estabilidad ante lluvias extremas debe vigilarse.</td>
+            <td><span class="lvl medio">Medio</span></td>
+          </tr>
+          <tr>
+            <td><strong>Sismos</strong></td>
+            <td>Sismicidad moderada asociada a fallas de la región oriental. Buena parte de las edificaciones antiguas requiere evaluación.</td>
+            <td><span class="lvl medio">Medio</span></td>
+          </tr>
+          <tr>
+            <td><strong>Erosión costera y marejada</strong></td>
+            <td>Afecta playas, instalaciones cercanas al mar y comunidades costeras durante temporales.</td>
+            <td><span class="lvl bajo">Bajo–medio</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="band">
+      <h2>Matriz de priorización</h2>
+      <p class="lead">Combina probabilidad e impacto. Haz clic en una casilla para ver qué significa y qué acción corresponde.</p>
+
+      <div class="matrix" role="group" aria-label="Matriz de probabilidad e impacto">
+        <div></div>
+        <div class="h">Impacto bajo</div>
+        <div class="h">Impacto medio</div>
+        <div class="h">Impacto alto</div>
+
+        <div class="h">Probabilidad alta</div>
+        <button class="cell c-m" data-cell="alta-bajo" aria-pressed="false">Vigilar</button>
+        <button class="cell c-a" data-cell="alta-medio" aria-pressed="false">Actuar</button>
+        <button class="cell c-a" data-cell="alta-alto" aria-pressed="false">Actuar ya</button>
+
+        <div class="h">Probabilidad media</div>
+        <button class="cell c-b" data-cell="media-bajo" aria-pressed="false">Aceptable</button>
+        <button class="cell c-m" data-cell="media-medio" aria-pressed="false">Planificar</button>
+        <button class="cell c-a" data-cell="media-alto" aria-pressed="false">Actuar</button>
+
+        <div class="h">Probabilidad baja</div>
+        <button class="cell c-b" data-cell="baja-bajo" aria-pressed="false">Aceptable</button>
+        <button class="cell c-m" data-cell="baja-medio" aria-pressed="false">Vigilar</button>
+        <button class="cell c-m" data-cell="baja-alto" aria-pressed="false">Planificar</button>
+      </div>
+
+      <div class="matrix-detail" id="matriz-detalle" aria-live="polite">Selecciona una casilla para ver su significado.</div>
+    </section>
+  </main>
+
+  <footer>
+    <strong>Gestión de riesgos y vulnerabilidades · Municipio de Moa, Holguín, Cuba</strong>
+    <p>Información orientativa. © <span id="anio"></span></p>
+    <nav aria-label="Pie">
+      <a href="index.html">Inicio</a>
+      <a href="amenazas.html">Amenazas</a>
+      <a href="vulnerabilidades.html">Vulnerabilidades</a>
+      <a href="gestion.html">Gestión</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
